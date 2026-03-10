@@ -1,0 +1,14 @@
+# XAMPP / PHP
+/db_config.php
+/setup_db.php
+/*.sql
+/temp/
+/tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
